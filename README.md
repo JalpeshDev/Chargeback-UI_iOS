@@ -2,6 +2,8 @@
 
 A modern iOS application built with SwiftUI.
 
+## loom video https://www.loom.com/share/001fee84da73451989101c68f85f6196
+
 ## ✨ Features
 
 - **Service Selection**: Choose from popular subscription services (Netflix, Hulu, Spotify, PlayStation+, Paramount+, YouTube Music)
